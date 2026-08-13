@@ -1,0 +1,21 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local / temporary
+*.log
+*.tmp
+*.bak
+*~
+.env
+.env.*
+
+# Generated / uploaded images
+/gallery/*
+!/gallery/.gitkeep
+
+/assets/images/intro/*
+!/assets/images/intro/.gitkeep
+
